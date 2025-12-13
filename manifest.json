@@ -1,9 +1,17 @@
 {
   "manifest_version": 3,
-  "name": "Voice Commander",
-  "version": "1.0",
-  "description": "Control any website using voice commands.",
-  "permissions": ["activeTab", "scripting"],
+  "name": "Voice Commander with Gemini",
+  "version": "2.0",
+  "description": "Control any website using voice commands powered by Gemini AI.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
   "action": {
     "default_popup": "popup.html"
   },
